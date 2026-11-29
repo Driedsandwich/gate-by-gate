@@ -24,7 +24,7 @@ Students meeting logic gates for the first time, self-taught developers, and the
 
 ## How it differs from existing tools
 
-What is different here: every answer is also checked against a circuit that is actually taped out on X Layer; the lesson circuits were chosen by reading the chain; and a learner's own circuit exports as a BLIF file, which in our test the official TapeOut canvas imported and accepted. The problem it addresses: TapeOut circuits are made of NAND gates (with LATCH memory and references to other circuits), so reading and designing NAND circuits is a first skill for a new TapeOut builder, and a first circuit should be close to tape-out.
+The official TapeOut canvas is where circuits are designed and taped out. Gate by Gate is the step before it: every answer is checked against a circuit that is actually taped out on X Layer, the lesson circuits were chosen by reading the chain, and the course ends with a learner's own circuit exported as a BLIF file, which in our test the canvas imported and accepted. The problem it addresses: TapeOut circuits are made of NAND gates (with LATCH memory and references to other circuits), so a new TapeOut builder first needs to read and design NAND circuits.
 
 ## Business model (plan, not yet validated)
 
