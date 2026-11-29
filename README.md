@@ -28,7 +28,9 @@ The official TapeOut canvas is where circuits are designed and taped out. Gate b
 
 ## Business model (plan, not yet validated)
 
-The learner course stays free. Planned revenue: (1) a classroom tier for teachers and schools (cohorts, assignments, progress); (2) sponsored lesson tracks, in which TapeOut ecosystem projects fund lessons built on the processors and circuits they publish. Why people would pay and keep using it: teachers reuse a course every term and save preparation time when answers are checked automatically; sponsors get learners who can read and build circuits on their processors. These are hypotheses we will test with the first classes.
+The learner course stays free. Planned revenue: (1) a classroom tier for teachers and schools (cohorts, assignments, progress); (2) sponsored lesson tracks, in which TapeOut ecosystem projects fund lessons built on the processors and circuits they publish. ## Why people would pay and keep using it
+
+Teachers reuse a course every term and save preparation time when answers are checked automatically; sponsors get learners who can read and build circuits on their processors. These are hypotheses we will test with the first classes.
 
 ## What we built during the event and what is next
 
