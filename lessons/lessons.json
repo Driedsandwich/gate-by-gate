@@ -1,0 +1,343 @@
+{
+ "chain": {
+  "name": "X Layer",
+  "chainId": 196,
+  "rpc": "https://rpc.xlayer.tech"
+ },
+ "factory": "0x1f09DAeFA827f02CBb40967cc91b259763760761",
+ "verified_at": "2026-11-30T01:36:31+0900",
+ "lessons": [
+  {
+   "key": "nand",
+   "title": "NAND",
+   "circuits": [
+    {
+     "processor": "0x839bdd6fa7a66416a609a735e11de5411b98574e",
+     "processor_index": 0,
+     "circuit_id": 105,
+     "nIn": 2,
+     "nOut": 1,
+     "gates": 1,
+     "has_ref": false,
+     "function": "NAND",
+     "truth_table_lsb_first": [
+      "1",
+      "1",
+      "1",
+      "0"
+     ]
+    },
+    {
+     "processor": "0x7995b5bf48adb2b893f12a1ef32d8db23d88da1e",
+     "processor_index": 131,
+     "circuit_id": 1,
+     "nIn": 2,
+     "nOut": 1,
+     "gates": 1,
+     "has_ref": false,
+     "function": "NAND",
+     "truth_table_lsb_first": [
+      "1",
+      "1",
+      "1",
+      "0"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "not",
+   "title": "NOT",
+   "circuits": [
+    {
+     "processor": "0xe0ef4fffd869cbd24b2f83e6d2d83109937e05ff",
+     "processor_index": 2,
+     "circuit_id": 23,
+     "nIn": 1,
+     "nOut": 1,
+     "gates": 1,
+     "has_ref": false,
+     "function": "NOT",
+     "truth_table_lsb_first": [
+      "1",
+      "0"
+     ]
+    },
+    {
+     "processor": "0xe0ef4fffd869cbd24b2f83e6d2d83109937e05ff",
+     "processor_index": 2,
+     "circuit_id": 24,
+     "nIn": 1,
+     "nOut": 1,
+     "gates": 1,
+     "has_ref": false,
+     "function": "NOT",
+     "truth_table_lsb_first": [
+      "1",
+      "0"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "and",
+   "title": "AND",
+   "circuits": [
+    {
+     "processor": "0x73153e5fd2acac604d49d6ca9fea27b750718f22",
+     "processor_index": 101,
+     "circuit_id": 5,
+     "nIn": 2,
+     "nOut": 1,
+     "gates": 2,
+     "has_ref": false,
+     "function": "AND",
+     "truth_table_lsb_first": [
+      "0",
+      "0",
+      "0",
+      "1"
+     ]
+    },
+    {
+     "processor": "0x7995b5bf48adb2b893f12a1ef32d8db23d88da1e",
+     "processor_index": 131,
+     "circuit_id": 7,
+     "nIn": 2,
+     "nOut": 1,
+     "gates": 2,
+     "has_ref": false,
+     "function": "AND",
+     "truth_table_lsb_first": [
+      "0",
+      "0",
+      "0",
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "or",
+   "title": "OR",
+   "circuits": [
+    {
+     "processor": "0x7995b5bf48adb2b893f12a1ef32d8db23d88da1e",
+     "processor_index": 131,
+     "circuit_id": 6,
+     "nIn": 2,
+     "nOut": 1,
+     "gates": 3,
+     "has_ref": false,
+     "function": "OR",
+     "truth_table_lsb_first": [
+      "0",
+      "1",
+      "1",
+      "1"
+     ]
+    },
+    {
+     "processor": "0x7995b5bf48adb2b893f12a1ef32d8db23d88da1e",
+     "processor_index": 131,
+     "circuit_id": 8,
+     "nIn": 2,
+     "nOut": 1,
+     "gates": 3,
+     "has_ref": false,
+     "function": "OR",
+     "truth_table_lsb_first": [
+      "0",
+      "1",
+      "1",
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "xor",
+   "title": "XOR",
+   "circuits": [
+    {
+     "processor": "0x839bdd6fa7a66416a609a735e11de5411b98574e",
+     "processor_index": 0,
+     "circuit_id": 1,
+     "nIn": 2,
+     "nOut": 1,
+     "gates": 4,
+     "has_ref": false,
+     "function": "XOR",
+     "truth_table_lsb_first": [
+      "0",
+      "1",
+      "1",
+      "0"
+     ]
+    },
+    {
+     "processor": "0x7995b5bf48adb2b893f12a1ef32d8db23d88da1e",
+     "processor_index": 131,
+     "circuit_id": 9,
+     "nIn": 2,
+     "nOut": 1,
+     "gates": 4,
+     "has_ref": false,
+     "function": "XOR",
+     "truth_table_lsb_first": [
+      "0",
+      "1",
+      "1",
+      "0"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "half_adder",
+   "title": "Half adder",
+   "circuits": [
+    {
+     "processor": "0xca6fa40e0b548aba9132f3f5050ee4c4c5eb7340",
+     "processor_index": 39,
+     "circuit_id": 2,
+     "nIn": 2,
+     "nOut": 2,
+     "gates": 5,
+     "has_ref": false,
+     "function": "HALF_ADDER(sum,carry)",
+     "truth_table_lsb_first": [
+      "00",
+      "10",
+      "10",
+      "01"
+     ]
+    },
+    {
+     "processor": "0xeab9f1fba310dbfd80cd2090679c80f155257f88",
+     "processor_index": 41,
+     "circuit_id": 2,
+     "nIn": 2,
+     "nOut": 2,
+     "gates": 5,
+     "has_ref": false,
+     "function": "HALF_ADDER(sum,carry)",
+     "truth_table_lsb_first": [
+      "00",
+      "10",
+      "10",
+      "01"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "full_adder",
+   "title": "Full adder",
+   "circuits": [
+    {
+     "processor": "0xca6fa40e0b548aba9132f3f5050ee4c4c5eb7340",
+     "processor_index": 39,
+     "circuit_id": 1,
+     "nIn": 3,
+     "nOut": 2,
+     "gates": 9,
+     "has_ref": false,
+     "function": "FULL_ADDER(sum,carry)",
+     "truth_table_lsb_first": [
+      "00",
+      "10",
+      "10",
+      "01",
+      "10",
+      "01",
+      "01",
+      "11"
+     ]
+    },
+    {
+     "processor": "0xd5bc8e63950aa26f0a633d1d9851a20feacac5bb",
+     "processor_index": 40,
+     "circuit_id": 1,
+     "nIn": 3,
+     "nOut": 2,
+     "gates": 9,
+     "has_ref": false,
+     "function": "FULL_ADDER(sum,carry)",
+     "truth_table_lsb_first": [
+      "00",
+      "10",
+      "10",
+      "01",
+      "10",
+      "01",
+      "01",
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "adder_2bit",
+   "title": "2-bit adder",
+   "circuits": [
+    {
+     "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
+     "processor_index": 275,
+     "circuit_id": 13,
+     "nIn": 4,
+     "nOut": 3,
+     "gates": 14,
+     "has_ref": false,
+     "function": "ADDER_2BIT(a=in0..1,b=in2..3,LSB first)",
+     "truth_table_lsb_first": [
+      "000",
+      "100",
+      "010",
+      "110",
+      "100",
+      "010",
+      "110",
+      "001",
+      "010",
+      "110",
+      "001",
+      "101",
+      "110",
+      "001",
+      "101",
+      "011"
+     ]
+    },
+    {
+     "processor": "0xb99c7388b6426367e496e902174a631f640729aa",
+     "processor_index": 374,
+     "circuit_id": 1,
+     "nIn": 4,
+     "nOut": 3,
+     "gates": 14,
+     "has_ref": false,
+     "function": "ADDER_2BIT(a=in0..1,b=in2..3,LSB first)",
+     "truth_table_lsb_first": [
+      "000",
+      "100",
+      "010",
+      "110",
+      "100",
+      "010",
+      "110",
+      "001",
+      "010",
+      "110",
+      "001",
+      "101",
+      "110",
+      "001",
+      "101",
+      "011"
+     ]
+    }
+   ]
+  }
+ ]
+}

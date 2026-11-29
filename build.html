@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build your own</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/theme.css">
+  <link rel="stylesheet" href="./css/site.css">
+  <script type="module" src="./js/build.mjs"></script>
+</head>
+<body>
+  <div id="shell"></div>
+  <main class="frame page" id="main" tabindex="-1">
+    <div class="page-heading">
+      <div><h1 data-copy="buildTitle"></h1><p data-copy="buildIntro"></p></div>
+      <button type="button" class="button secondary help" data-help><span aria-hidden="true">?</span> <span data-copy="help"></span></button>
+    </div>
+    <div class="page-status" id="build-status" role="status"></div>
+    <div id="build-grid" class="build-grid" hidden>
+      <section class="panel builder" aria-labelledby="builder-title">
+        <div class="build-toolbar target-toolbar">
+          <h2 id="builder-title" data-copy="buildCircuit"></h2>
+          <label class="target-control">
+            <span data-copy="target"></span>
+            <select class="select-field" id="target"></select>
+          </label>
+        </div>
+        <div class="circuit-pane">
+          <div class="circuit-head"><h3 data-copy="circuit"></h3><span id="gate-use"></span></div>
+          <div class="circuit-scroll" id="diagram"></div>
+          <div class="circuit-legend">
+            <span><i class="legend-zero" aria-hidden="true"></i><span data-copy="logic0"></span></span>
+            <span><i class="legend-one" aria-hidden="true"></i><span data-copy="logic1"></span></span>
+          </div>
+        </div>
+        <div class="build-toolbar">
+          <h3 data-copy="wiring"></h3>
+          <div class="build-actions">
+            <button class="button primary" type="button" id="add-gate"><span aria-hidden="true">+</span><span data-copy="addGate"></span></button>
+            <button class="button secondary" type="button" id="remove-gate" data-copy="removeGate"></button>
+          </div>
+        </div>
+        <div class="gate-wiring" id="wiring"></div>
+        <p class="build-note" id="output-rule"></p>
+      </section>
+      <section class="panel build-side" aria-labelledby="target-title">
+        <div class="section-heading"><h2 id="target-title" data-copy="targetTable"></h2><span class="count" id="build-ports"></span></div>
+        <div id="target-table"></div>
+        <p class="build-note" id="target-match" role="status"></p>
+        <section class="export-area" aria-labelledby="export-title">
+          <h2 id="export-title" data-copy="export"></h2>
+          <p class="build-note" id="dimensions"></p>
+          <div class="input-field">
+            <label for="hex" data-copy="hex"></label>
+            <textarea class="text-field" id="hex" rows="3" readonly spellcheck="false" autocapitalize="off"></textarea>
+          </div>
+          <div class="build-actions">
+            <button class="button primary" id="copy-hex" type="button" data-copy="copy"></button>
+            <a class="button secondary" id="export-blif" download="my-circuit.blif" data-copy="downloadBlif" hidden></a>
+            <a class="button secondary" href="https://tapeout.net/" target="_blank" rel="noopener noreferrer" data-copy="canvas"></a>
+          </div>
+          <p class="build-note" data-copy="exportHint"></p>
+          <p class="copy-status" id="copy-status" role="status"></p>
+        </section>
+      </section>
+    </div>
+  </main>
+  <footer id="footer"></footer>
+</body>
+</html>

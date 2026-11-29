@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For teachers</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/theme.css">
+  <link rel="stylesheet" href="./css/site.css">
+  <script type="module" src="./js/teacher.mjs"></script>
+</head>
+<body>
+  <div id="shell"></div>
+  <main class="frame page" id="main" tabindex="-1">
+    <div class="page-heading teacher-intro">
+      <div><h1 data-copy="teacherTitle"></h1><p data-copy="teacherIntro"></p></div>
+      <button type="button" class="button secondary help" data-help><span aria-hidden="true">?</span> <span data-copy="help"></span></button>
+    </div>
+    <section class="panel teacher-tools">
+      <div>
+        <h2><a id="share" data-copy="share"></a></h2>
+        <div class="input-field">
+          <label class="sr-only" for="share-url" data-copy="share"></label>
+          <input class="text-field" id="share-url" type="url" size="35" readonly>
+        </div>
+        <p class="copy-status" id="copy-status" role="status"></p>
+      </div>
+      <div class="build-actions">
+        <button type="button" class="button secondary" id="copy-link" data-copy="copyLink"></button>
+        <button type="button" class="button primary" id="print" data-copy="print" disabled></button>
+      </div>
+    </section>
+    <div class="page-status" id="worksheet-status" role="status"></div>
+    <article class="panel worksheet" id="worksheet" aria-labelledby="worksheet-title" hidden>
+      <header class="worksheet-heading">
+        <h2 id="worksheet-title" data-copy="worksheet"></h2>
+        <p data-copy="worksheetIntro"></p>
+        <div class="student-fields">
+          <div><strong data-copy="name"></strong> <span></span></div>
+          <div><strong data-copy="date"></strong> <span></span></div>
+        </div>
+      </header>
+      <div class="worksheet-grid" id="worksheet-lessons"></div>
+    </article>
+  </main>
+  <footer id="footer"></footer>
+</body>
+</html>

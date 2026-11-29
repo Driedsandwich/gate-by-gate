@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learn logic gates</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/theme.css">
+  <link rel="stylesheet" href="./css/site.css">
+  <script type="module" src="./js/course.mjs"></script>
+</head>
+<body>
+  <div id="shell"></div>
+  <main class="frame page" id="main" tabindex="-1">
+    <div class="page-heading">
+      <div><h1 data-copy="courseTitle"></h1><p data-copy="courseIntro"></p></div>
+      <button type="button" class="button secondary help" data-help><span aria-hidden="true">?</span> <span data-copy="help"></span></button>
+    </div>
+    <div id="course-status" class="page-status" role="status"></div>
+    <div class="course-grid" id="course-grid" hidden>
+      <aside class="panel outline" aria-labelledby="outline-title">
+        <h2 id="outline-title" data-copy="outline"></h2>
+        <div class="progress-block">
+          <progress id="progress" max="1" value="0" aria-labelledby="progress-caption"></progress>
+          <p id="progress-caption"></p>
+        </div>
+        <ol id="lessons" class="lesson-list"></ol>
+      </aside>
+      <section class="panel lesson" aria-labelledby="lesson-title">
+        <div class="lesson-heading">
+          <div>
+            <p class="lesson-position" id="lesson-position"></p>
+            <h2 id="lesson-title" tabindex="-1"></h2>
+            <p id="explanation" class="explanation"></p>
+          </div>
+          <figure class="symbol" id="symbol"></figure>
+        </div>
+        <div class="circuit-pane">
+          <div class="circuit-head"><h3 data-copy="circuit"></h3><span id="gate-count"></span></div>
+          <div class="circuit-scroll" id="diagram"></div>
+          <p id="switch-hint" class="switch-hint" data-copy="switchHint" hidden></p>
+          <div class="circuit-legend">
+            <span><i class="legend-zero" aria-hidden="true"></i><span data-copy="logic0"></span></span>
+            <span><i class="legend-one" aria-hidden="true"></i><span data-copy="logic1"></span></span>
+            <span><i class="legend-hidden" aria-hidden="true"></i><span data-copy="hiddenSignal"></span></span>
+          </div>
+        </div>
+        <details class="connections" id="connections" hidden>
+          <summary data-copy="connections"></summary>
+          <ul id="connection-list"></ul>
+        </details>
+        <section class="truth" aria-labelledby="truth-title">
+          <div class="section-heading"><h3 id="truth-title" data-copy="truthTable"></h3><span class="count" id="row-count"></span></div>
+          <div class="table-scroll" id="truth-table"></div>
+        </section>
+      </section>
+      <aside class="panel prediction" aria-labelledby="prediction-title">
+        <h2 id="prediction-title" data-copy="prediction"></h2>
+        <p class="prediction-hint" data-copy="predictionHint"></p>
+        <div class="input-summary"><span data-copy="activeInputs"></span><span id="current-inputs"></span></div>
+        <div id="prediction-bits"></div>
+        <button class="button primary check-button" id="check" type="button" aria-describedby="check-help">
+          <span id="check-text" data-copy="check"></span><span aria-hidden="true">↗</span>
+        </button>
+        <p id="check-help" class="check-help" data-copy="checkHelp"></p>
+        <p id="xlayer-intro" class="check-help" data-copy="xlayerIntro" hidden></p>
+        <div id="check-result" class="check-result" aria-live="polite" aria-atomic="true"></div>
+        <div id="advance" class="advance"></div>
+      </aside>
+    </div>
+  </main>
+  <footer id="footer"></footer>
+</body>
+</html>

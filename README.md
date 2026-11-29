@@ -1,0 +1,100 @@
+# Gate by Gate
+
+> Set the inputs, predict the outputs, and check your reasoning against real circuits on X Layer.
+
+This static, bilingual course covers eight digital logic lessons from NAND through the 2-bit adder. Finish a lesson by predicting and checking every input combination. The builder can wire up to six NAND gates and compare its output with a target truth table locally. The teacher page provides a course link and a printable worksheet. [Machine-readable course data](lessons/lessons.json) and [AI tutor instructions](llms.txt) are published at stable relative paths.
+
+## Run locally
+
+From the repository root, start the static server and open [http://localhost:8000/](http://localhost:8000/).
+
+```sh
+python3 -m http.server
+```
+
+For GitHub Pages, publish the repository root. The site is plain HTML, CSS, and browser ES modules with relative asset URLs. There is no build step or package install.
+
+The browser reads the app name, bilingual tagline, and default theme from [`js/config.mjs`](js/config.mjs). After changing the name or English tagline, run `node scripts/sync-branding.mjs` to refresh the heading and tagline in this README and `llms.txt`.
+
+## Open a specific lesson state
+
+Append a query string to the lesson page, for example `?lesson=adder_2bit&inputs=1010&predict=010&check=1&lang=zh&theme=dusk`.
+
+| Parameter | What it sets on load |
+| --- | --- |
+| `lesson` | A lesson key from `lessons/lessons.json`, such as `nand` or `adder_2bit`. It takes precedence over the saved lesson. |
+| `inputs` | One `0` or `1` per input, least significant bit first. For NAND, `10` means A=1 and B=0. For the 2-bit adder, use `a0,a1,b0,b1` order. The default is all zeros. |
+| `predict` | One `0` or `1` per output in the displayed order, least significant bit first. For the 2-bit adder, use `sum0,sum1,carry` order. |
+| `check=1` | Runs one live read after the circuit loads when the URL provides a complete prediction. A successful check counts toward progress as usual. |
+| `lang` | `zh` for Simplified Chinese or `en` for English. |
+| `theme` | `neutral`, `marine`, `clay`, or `dusk`. A valid URL value takes precedence over the saved theme. |
+
+An invalid bit string falls back to the default for that field and prevents the automatic check. An unknown lesson key falls back to the saved or first lesson and discards the linked inputs, prediction, and automatic check. Language and theme also work on the builder and teacher pages.
+
+## TapeOut on X Layer
+
+X Layer is a public blockchain (chain ID 196). A TapeOut processor is a smart contract that stores circuits by ID. The course and worksheet use the first listed circuit for each lesson.
+
+The browser fetches the contract's `netlist(uint256)` with `eth_call`, decodes its NAND records, and arranges gates by dependency depth. When the learner checks an answer, the browser evaluates those same bytes locally and asks the processor for `eval(uint256,bytes)`. The local result drives the board. A successful read fills the truth table and reports the returned bits, check time, circuit ID, and contract address. If the local and on-chain bits differ, the result shows both. The RPC client only uses `eth_call` and `eth_chainId`. No wallet, transaction, signature, or payment is required. [TAP-02 specification](https://github.com/TapeOutProtocol/TAPs/blob/main/TAPs/TAP-02.md)
+
+## Limits
+
+- The lesson evaluator handles the combinational NAND records used by this course. TAP-02 LATCH and REF records are outside its scope.
+- Lesson diagrams and checks require a reachable X Layer RPC. Failed checks leave the row uncounted and can be retried. Builder simulation and worksheet generation depend only on static site files.
+- Progress, the selected lesson, language, and theme use local storage when available. They are specific to the browser and site origin. Builder designs are kept in the current page session and reset when the target changes.
+- The builder offers targets achievable within six NAND gates. The last gate or gates are the TAP-02 outputs, in gate order. Keep the displayed input and output counts with the hex. The BLIF download carries the pin names and logic for the official canvas's **Import BLIF** control. The canvas may synthesize a different NAND layout for that logic. [TapeOut](https://tapeout.net/)
+
+## Verification
+
+With a recent Node.js release that provides `fetch`, run:
+
+```sh
+node test/check_lessons.mjs
+node test/contrast.mjs
+```
+
+The lesson test checks the RPC's chain ID, fetches both real netlists for every lesson, and compares every input row across the browser engine, on-chain `eval`, and the published truth table. It fails on a mismatch or a request error.
+
+The contrast test reads the CSS palettes and reports the lowest ratio in each group for all four themes. It requires 4.5:1 for regular text and button text, and 3:1 for large text and UI boundaries. [WCAG text contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) · [WCAG non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html)
+
+## Observed results
+
+Ran both commands on 2026-11-30 JST with Node.js v26.13.0.
+
+`node test/check_lessons.mjs`
+
+```text
+X Layer chain ID 196 | 8 lessons
+┌─────────────┬──────────┬──────┬────────────┬────────┐
+│ (index)     │ Circuits │ Rows │ Mismatches │ Errors │
+├─────────────┼──────────┼──────┼────────────┼────────┤
+│ NAND        │ 2        │ 8    │ 0          │ 0      │
+│ NOT         │ 2        │ 4    │ 0          │ 0      │
+│ AND         │ 2        │ 8    │ 0          │ 0      │
+│ OR          │ 2        │ 8    │ 0          │ 0      │
+│ XOR         │ 2        │ 8    │ 0          │ 0      │
+│ Half adder  │ 2        │ 8    │ 0          │ 0      │
+│ Full adder  │ 2        │ 16   │ 0          │ 0      │
+│ 2-bit adder │ 2        │ 32   │ 0          │ 0      │
+│ Total       │ 16       │ 92   │ 0          │ 0      │
+└─────────────┴──────────┴──────┴────────────┴────────┘
+```
+
+`node test/contrast.mjs`
+
+```text
+WCAG contrast | lowest ratios by theme
+┌─────────┬──────────┬─────────────┬────────────┬───────────────┐
+│ (index) │ Text     │ Button text │ Large text │ UI boundaries │
+├─────────┼──────────┼─────────────┼────────────┼───────────────┤
+│ neutral │ '5.86:1' │ '6.15:1'    │ '13.67:1'  │ '3.23:1'      │
+│ marine  │ '5.69:1' │ '6.23:1'    │ '12.63:1'  │ '3.11:1'      │
+│ clay    │ '5.48:1' │ '6.06:1'    │ '12.24:1'  │ '3.46:1'      │
+│ dusk    │ '6.71:1' │ '6.71:1'    │ '12.76:1'  │ '3.92:1'      │
+└─────────┴──────────┴─────────────┴────────────┴───────────────┘
+204 checks | 0 failures
+```
+
+## Not done
+
+- Direct pasting of TAP-02 hex into the official TapeOut canvas. The canvas's file menu exposes design-file and BLIF import. The builder exports TAP-02 hex and provides a BLIF download for that canvas.
