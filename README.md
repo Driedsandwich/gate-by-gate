@@ -4,6 +4,28 @@
 
 This static, bilingual course covers eight digital logic lessons from NAND through the 2-bit adder. Finish a lesson by predicting and checking every input combination. The builder can wire up to six NAND gates and compare its output with a target truth table locally. The teacher page provides a course link and a printable worksheet. [Machine-readable course data](lessons/lessons.json) and [AI tutor instructions](llms.txt) are published at stable relative paths.
 
+**Live site:** https://driedsandwich.github.io/gate-by-gate/ · **Demo video:** https://youtu.be/kyUhxMuNmSs · Built for X Layer TapeOut Accelerate
+
+## What it is
+
+A free, open-source browser course in digital logic: NAND, NOT, AND, OR, XOR, half adder, full adder and 2-bit adder. In each lesson the learner flips the inputs, predicts every output and presses **Check on X Layer**. The app evaluates the circuit locally and also calls the read-only `eval()` of a real TapeOut circuit on X Layer, then shows whether the prediction matched, what the circuit returned, its contract address and circuit id. No wallet, no account, no money; nothing is sent.
+
+## How it uses TapeOut on X Layer
+
+Every lesson runs on circuits the community already taped out on X Layer. We scanned 461 processors and 12,351 circuits (2026-11-30) and picked 16 circuits, two per lesson, whose complete truth tables we verified against on-chain `eval()` for every input (92 rows, 0 mismatches). They are textbook NAND constructions, from 1 gate (NAND, NOT) to 9 gates (full adder) and 14 gates (2-bit adder). The **Build your own** canvas exports the learner's circuit as a TAP-02 netlist and as a BLIF file; the BLIF file imports into the official TapeOut canvas ("导入 BLIF 网表" / Import BLIF netlist) and passes its self-check, so a first circuit is one step from tape-out. (The canvas importer may add buffer gates, so the imported design can have more gates than the one built here.)
+
+## Who it is for and how we reach them
+
+Students meeting logic gates for the first time, self-taught developers, and the teachers who assign the lessons. Teachers get a share link and a printable worksheet listing each lesson's circuit address and id; AI tutors get `lessons.json` and `llms.txt` describing how to check a learner's answer with `eval()`. Plan: reach learners through teachers and open-source sharing, and through the TapeOut community, where new circuit designers are needed.
+
+## Business model (plan, not yet validated)
+
+The learner course stays free. Planned revenue: (1) a classroom tier for teachers and schools (cohorts, assignments, progress); (2) sponsored lesson tracks, where ecosystem projects fund lessons built on their own processors and circuits. Why people would pay and keep using it: teachers reuse a course every term and save preparation time when checks are automatic; sponsors gain learners who can read and build circuits on their processors. These are hypotheses we will test with the first classes.
+
+## What we built during the event and what is next
+
+Built during the event, with AI coding assistance: the 8-lesson course, live on-chain checks, the NAND builder with TAP-02 and BLIF export, teacher materials, the AI-agent files, and the chain scan that selected the circuits. Next: more lessons beyond the adder, a daily NAND challenge, graduation circuits that learners tape out themselves, and the first classroom pilots.
+
 ## Run locally
 
 From the repository root, start the static server and open [http://localhost:8000/](http://localhost:8000/).
