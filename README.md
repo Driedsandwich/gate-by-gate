@@ -8,23 +8,23 @@ This static, bilingual course covers eight digital logic lessons from NAND throu
 
 ## What it is
 
-Gate by Gate is a free, open-source browser course in digital logic with eight lessons: NAND, NOT, AND, OR, XOR, half adder, full adder and 2-bit adder. Its answers come from TapeOut, a protocol that stores logic circuits built from NAND gates as contracts on the X Layer blockchain, where anyone can evaluate them ("tape-out" means publishing a circuit this way).
+Gate by Gate is a free, open-source browser course in digital logic with eight lessons: NAND, NOT, AND, OR, XOR, half adder, full adder and 2-bit adder. Its answers come from TapeOut, a protocol that stores logic circuits (networks of NAND gates, with LATCH memory and references to other circuits) as contracts on the X Layer blockchain, where anyone can evaluate them ("tape-out" means publishing a circuit this way).
 
 In each lesson the learner flips the inputs, predicts every output and presses **Check on X Layer**. The app calls the read-only `eval()` function of the real TapeOut circuit for that lesson, compares the returned outputs with the prediction, and shows the circuit's contract address and id. The browser also evaluates the same circuit to light up the wiring diagram and to flag any difference from the chain. No wallet or account is needed: the check is a read-only `eth_call`, so no transaction is signed or sent.
 
 ## How it uses TapeOut on X Layer
 
-TapeOut circuits live in processor contracts, and each processor holds numbered circuits. On 2026-11-30 we read every processor registered in the TapeOut factory on X Layer (461 processors; 12,351 registered circuit IDs, 12,009 with readable records) and picked 16 circuits, two per lesson, that other builders had already taped out. For each one we checked the complete truth table against on-chain `eval()` for every input (92 rows, 0 mismatches). They are textbook NAND constructions, from 1 gate (NAND, NOT) to 9 gates (full adder) and 14 gates (2-bit adder).
+TapeOut circuits live in processor contracts, and each processor holds numbered circuits. On 2026-11-30 we read every processor registered in the TapeOut factory on X Layer (461 processors; 12,351 registered circuit IDs, 12,009 with readable records) and picked 16 circuits, two per lesson, that other builders had already taped out. For each one we checked the complete truth table against on-chain `eval()` for every input (92 rows, 0 mismatches). They range from 1 gate (NAND, NOT) to 9 gates (full adder) and 14 gates (2-bit adder).
 
 On the **Build your own** page the learner wires up to six NAND gates and exports the circuit as a TAP-02 netlist (TapeOut's circuit format) and as a BLIF file. We imported such a BLIF file into the official TapeOut canvas ("导入 BLIF 网表" / Import BLIF netlist), and it passed the canvas's self-check ("自检通过，可流片", ready to tape out), so the learner's next step is the official tape-out flow. In our test the importer turned a 2-gate AND into an 8-gate design.
 
 ## Who it is for and how we reach them
 
-Students meeting logic gates for the first time, self-taught developers, and the teachers who assign the lessons. The **For teachers** page gives a share link to any lesson and a printable worksheet that lists each lesson's circuit address and id. AI tutors get `lessons.json` and `llms.txt`, which describe how to check a learner's answer with `eval()`. Plan: reach learners through teachers, who bring a whole class at once; through open-source sharing; and through the TapeOut community, where every new builder starts with NAND circuits.
+Students meeting logic gates for the first time, self-taught developers, and the teachers who assign the lessons. The **For teachers** page gives a share link to any lesson and a printable worksheet that lists each lesson's circuit address and id. AI tutors get `lessons.json` and `llms.txt`, which describe how to check a learner's answer with `eval()`. Plan: reach learners through teachers, who bring a whole class at once; through open-source sharing; and through the TapeOut community, whose circuits are made of NAND gates.
 
 ## How it differs from existing tools
 
-Unlike a browser-only logic simulator, every answer here is also checked against a circuit that is actually taped out on X Layer; the lesson circuits were chosen by reading the chain; and a learner's own circuit exports as a BLIF file that the official TapeOut canvas imports. The problem it addresses: every TapeOut circuit is built from NAND gates, so reading and designing NAND circuits is the first skill a new TapeOut builder needs, and a first circuit should be close to tape-out.
+What is different here: every answer is also checked against a circuit that is actually taped out on X Layer; the lesson circuits were chosen by reading the chain; and a learner's own circuit exports as a BLIF file, which in our test the official TapeOut canvas imported and accepted. The problem it addresses: TapeOut circuits are made of NAND gates (with LATCH memory and references to other circuits), so reading and designing NAND circuits is a first skill for a new TapeOut builder, and a first circuit should be close to tape-out.
 
 ## Business model (plan, not yet validated)
 
