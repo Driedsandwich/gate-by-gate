@@ -12,7 +12,7 @@ A free, open-source browser course in digital logic: NAND, NOT, AND, OR, XOR, ha
 
 ## How it uses TapeOut on X Layer
 
-Every lesson runs on circuits the community already taped out on X Layer. We scanned 461 processors and 12,351 circuits (2026-11-30) and picked 16 circuits, two per lesson, whose complete truth tables we verified against on-chain `eval()` for every input (92 rows, 0 mismatches). They are textbook NAND constructions, from 1 gate (NAND, NOT) to 9 gates (full adder) and 14 gates (2-bit adder). The **Build your own** canvas exports the learner's circuit as a TAP-02 netlist and as a BLIF file; the BLIF file imports into the official TapeOut canvas ("导入 BLIF 网表" / Import BLIF netlist) and passes its self-check, so a first circuit is one step from tape-out. (The canvas importer may add buffer gates, so the imported design can have more gates than the one built here.)
+Every lesson runs on circuits the community already taped out on X Layer. We scanned all 461 processors on X Layer (2026-11-30; 12,351 registered circuit IDs, 12,009 with readable records) and picked 16 circuits, two per lesson, whose complete truth tables we verified against on-chain `eval()` for every input (92 rows, 0 mismatches). They are textbook NAND constructions, from 1 gate (NAND, NOT) to 9 gates (full adder) and 14 gates (2-bit adder). The **Build your own** canvas exports the learner's circuit as a TAP-02 netlist and as a BLIF file; the BLIF file imports into the official TapeOut canvas ("导入 BLIF 网表" / Import BLIF netlist) and passes its self-check, so a first circuit is one step from tape-out. (The canvas importer may add buffer gates, so the imported design can have more gates than the one built here.)
 
 ## Who it is for and how we reach them
 
