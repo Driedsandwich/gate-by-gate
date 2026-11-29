@@ -18,6 +18,10 @@ Every lesson runs on circuits the community already taped out on X Layer. We sca
 
 Students meeting logic gates for the first time, self-taught developers, and the teachers who assign the lessons. Teachers get a share link and a printable worksheet listing each lesson's circuit address and id; AI tutors get `lessons.json` and `llms.txt` describing how to check a learner's answer with `eval()`. Plan: reach learners through teachers and open-source sharing, and through the TapeOut community, where new circuit designers are needed.
 
+## How it differs from existing tools
+
+Generic logic simulators evaluate circuits only inside the browser. Here every answer is also checked against a circuit that is actually taped out on X Layer, the lesson circuits were chosen by scanning the chain, and a learner's own circuit exports as a BLIF file that the official TapeOut canvas imports. The problem it addresses: TapeOut needs people who can read and design NAND circuits, and a first circuit should be one step from tape-out.
+
 ## Business model (plan, not yet validated)
 
 The learner course stays free. Planned revenue: (1) a classroom tier for teachers and schools (cohorts, assignments, progress); (2) sponsored lesson tracks, where ecosystem projects fund lessons built on their own processors and circuits. Why people would pay and keep using it: teachers reuse a course every term and save preparation time when checks are automatic; sponsors gain learners who can read and build circuits on their processors. These are hypotheses we will test with the first classes.
