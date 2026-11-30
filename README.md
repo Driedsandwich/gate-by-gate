@@ -4,7 +4,7 @@
 
 This static, bilingual course covers eight digital logic lessons from NAND through the 2-bit adder. Finish a lesson by predicting and checking every input combination. The builder can wire up to six NAND gates and compare its output with a target truth table locally. The teacher page provides a course link and a printable worksheet. [Machine-readable course data](lessons/lessons.json) and [AI tutor instructions](llms.txt) are published at stable relative paths.
 
-**Live site:** https://driedsandwich.github.io/gate-by-gate/ · **Demo video:** https://youtu.be/kyUhxMuNmSs · Built for X Layer TapeOut Accelerate
+**Live site:** https://driedsandwich.github.io/gate-by-gate/ · **Demo video:** https://youtu.be/b7QYxBeA1B8 · Built for X Layer TapeOut Accelerate
 
 ## What it is
 
