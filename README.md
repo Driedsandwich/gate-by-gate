@@ -137,6 +137,14 @@ WCAG contrast | lowest ratios by theme
 204 checks | 0 failures
 ```
 
+`node --test test/daily.test.mjs`
+
+```text
+# tests 4
+# pass 4
+# fail 0
+```
+
 `node test/check_daily.mjs`
 
 ```text
