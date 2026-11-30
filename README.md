@@ -20,9 +20,9 @@ On the **Build your own** page the learner wires up to six NAND gates and export
 
 ## Daily puzzle
 
-The daily NAND puzzle rotates through 54 truth tables by UTC date. Wire up to 16 gates, compare your design with par, and keep your best gate count in your browser. Use `daily.html?date=YYYY-MM-DD` to open a specific day. [Play the daily puzzle](daily.html)
+The daily NAND puzzle rotates through 59 truth tables by UTC date. Wire up to 16 gates, compare your design with par, and keep your best gate count in your browser. Use `daily.html?date=YYYY-MM-DD` to open a specific day. [Play the daily puzzle](daily.html)
 
-Par is the smallest gate count found for that exact truth table among readable NAND-only circuits in the 2026-11-30 X Layer TapeOut scan. The theoretical minimum can be lower. **Read the par circuit on X Layer** evaluates each row with read-only requests. The check is free and sends no transaction. [Scanned reference circuits and copy counts](data/daily_puzzles.json)
+Par is the smallest gate count among the X Layer circuits in our read-only 2026-11-30 scan that compute that exact truth table: of 12,009 circuits with readable netlists, the 5,505 without REF or LATCH, with 1 to 4 inputs and at most 4 outputs. Circuits that use REF are not compared, and the theoretical minimum can be lower. **Read the par circuit on X Layer** evaluates each row with read-only requests. The check is free and sends no transaction. [Scanned reference circuits and copy counts](data/daily_puzzles.json)
 
 ## Who it is for and how we reach them
 
@@ -144,7 +144,7 @@ X Layer chain ID 196 | daily puzzles
 ┌─────────┬─────────┬──────┬────────────┬────────┐
 │ (index) │ Puzzles │ Rows │ Mismatches │ Errors │
 ├─────────┼─────────┼──────┼────────────┼────────┤
-│ Total   │ 54      │ 546  │ 0          │ 0      │
+│ Total   │ 59      │ 626  │ 0          │ 0      │
 └─────────┴─────────┴──────┴────────────┴────────┘
 ```
 
