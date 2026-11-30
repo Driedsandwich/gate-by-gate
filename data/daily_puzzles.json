@@ -1,5 +1,5 @@
 {
- "source": "Read-only scan of X Layer TapeOut on 2026-11-30: 12,351 circuits registered, 12,009 with readable netlists. 5,505 of them have no REF and no LATCH, 1 to 4 inputs and at most 4 outputs. Each puzzle is one truth table computed by at least one of those circuits whose fewest-gates copy has at most 16 gates. par = the fewest gates among those circuits with exactly this truth table; copies_on_chain counts those circuits. Circuits that use REF are not compared, and par is not a proven minimum.",
+ "source": "Read-only scan of X Layer TapeOut on 2026-11-30: 12,351 circuits registered, 12,009 with readable netlists. 5,505 of them have no REF and no LATCH, 1 to 4 inputs and at most 4 outputs. Each puzzle is one truth table computed by at least one of those circuits whose fewest-gates copy has at most 16 gates. par = the fewest gates among those circuits with exactly this truth table; same_truth_table_circuits counts those circuits. Circuits that use REF are not compared, and par is not a proven minimum.",
  "chain": {
   "name": "X Layer",
   "chainId": 196
@@ -19,7 +19,7 @@
     "processor": "0xe0ef4fffd869cbd24b2f83e6d2d83109937e05ff",
     "processor_index": 2,
     "circuit_id": 23,
-    "copies_on_chain": 460
+    "same_truth_table_circuits": 460
    }
   },
   {
@@ -36,7 +36,7 @@
     "processor": "0x70c9a34e612e485960f602d3fca9c417fac5cc48",
     "processor_index": 49,
     "circuit_id": 1,
-    "copies_on_chain": 38
+    "same_truth_table_circuits": 38
    }
   },
   {
@@ -53,7 +53,7 @@
     "processor": "0x526b96238cc418d909005e2e2d79e327da4bd0f7",
     "processor_index": 29,
     "circuit_id": 3,
-    "copies_on_chain": 18
+    "same_truth_table_circuits": 18
    }
   },
   {
@@ -72,7 +72,7 @@
     "processor": "0x7995b5bf48adb2b893f12a1ef32d8db23d88da1e",
     "processor_index": 131,
     "circuit_id": 2,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -91,7 +91,7 @@
     "processor": "0x839bdd6fa7a66416a609a735e11de5411b98574e",
     "processor_index": 0,
     "circuit_id": 105,
-    "copies_on_chain": 2161
+    "same_truth_table_circuits": 2161
    }
   },
   {
@@ -110,7 +110,7 @@
     "processor": "0x7995b5bf48adb2b893f12a1ef32d8db23d88da1e",
     "processor_index": 131,
     "circuit_id": 3,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -129,7 +129,7 @@
     "processor": "0x73153e5fd2acac604d49d6ca9fea27b750718f22",
     "processor_index": 101,
     "circuit_id": 5,
-    "copies_on_chain": 59
+    "same_truth_table_circuits": 59
    }
   },
   {
@@ -148,7 +148,7 @@
     "processor": "0x57f319cf056f72f48cf1dbb670f2a3db007aa355",
     "processor_index": 272,
     "circuit_id": 21,
-    "copies_on_chain": 16
+    "same_truth_table_circuits": 16
    }
   },
   {
@@ -167,7 +167,7 @@
     "processor": "0x7995b5bf48adb2b893f12a1ef32d8db23d88da1e",
     "processor_index": 131,
     "circuit_id": 6,
-    "copies_on_chain": 41
+    "same_truth_table_circuits": 41
    }
   },
   {
@@ -186,7 +186,7 @@
     "processor": "0x839bdd6fa7a66416a609a735e11de5411b98574e",
     "processor_index": 0,
     "circuit_id": 1,
-    "copies_on_chain": 36
+    "same_truth_table_circuits": 36
    }
   },
   {
@@ -205,7 +205,7 @@
     "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
     "processor_index": 323,
     "circuit_id": 52,
-    "copies_on_chain": 99
+    "same_truth_table_circuits": 99
    }
   },
   {
@@ -224,7 +224,7 @@
     "processor": "0x7995b5bf48adb2b893f12a1ef32d8db23d88da1e",
     "processor_index": 131,
     "circuit_id": 16,
-    "copies_on_chain": 57
+    "same_truth_table_circuits": 57
    }
   },
   {
@@ -243,7 +243,7 @@
     "processor": "0x7995b5bf48adb2b893f12a1ef32d8db23d88da1e",
     "processor_index": 131,
     "circuit_id": 5,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -262,7 +262,7 @@
     "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
     "processor_index": 323,
     "circuit_id": 60,
-    "copies_on_chain": 45
+    "same_truth_table_circuits": 45
    }
   },
   {
@@ -281,7 +281,7 @@
     "processor": "0xca6fa40e0b548aba9132f3f5050ee4c4c5eb7340",
     "processor_index": 39,
     "circuit_id": 2,
-    "copies_on_chain": 50
+    "same_truth_table_circuits": 50
    }
   },
   {
@@ -300,7 +300,7 @@
     "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
     "processor_index": 323,
     "circuit_id": 64,
-    "copies_on_chain": 36
+    "same_truth_table_circuits": 36
    }
   },
   {
@@ -319,7 +319,7 @@
     "processor": "0x7995b5bf48adb2b893f12a1ef32d8db23d88da1e",
     "processor_index": 131,
     "circuit_id": 12,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -338,7 +338,7 @@
     "processor": "0xe2a6c6393b5a8b99cb481035eb8e244c66641cd7",
     "processor_index": 333,
     "circuit_id": 16,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -361,7 +361,7 @@
     "processor": "0x9e2849c04a513fe64db07521cbe52d078d905c0e",
     "processor_index": 414,
     "circuit_id": 12,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -384,7 +384,7 @@
     "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
     "processor_index": 275,
     "circuit_id": 9,
-    "copies_on_chain": 11
+    "same_truth_table_circuits": 11
    }
   },
   {
@@ -407,7 +407,7 @@
     "processor": "0x9e2849c04a513fe64db07521cbe52d078d905c0e",
     "processor_index": 414,
     "circuit_id": 11,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -430,7 +430,7 @@
     "processor": "0xca6fa40e0b548aba9132f3f5050ee4c4c5eb7340",
     "processor_index": 39,
     "circuit_id": 3,
-    "copies_on_chain": 44
+    "same_truth_table_circuits": 44
    }
   },
   {
@@ -453,7 +453,7 @@
     "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
     "processor_index": 275,
     "circuit_id": 18,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -476,7 +476,7 @@
     "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
     "processor_index": 275,
     "circuit_id": 17,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -499,7 +499,7 @@
     "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
     "processor_index": 275,
     "circuit_id": 6,
-    "copies_on_chain": 62
+    "same_truth_table_circuits": 62
    }
   },
   {
@@ -522,7 +522,7 @@
     "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
     "processor_index": 275,
     "circuit_id": 10,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -545,7 +545,7 @@
     "processor": "0x6f74553bae997e896ad76bac27401602a01790e8",
     "processor_index": 254,
     "circuit_id": 4,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -568,7 +568,7 @@
     "processor": "0xca6fa40e0b548aba9132f3f5050ee4c4c5eb7340",
     "processor_index": 39,
     "circuit_id": 1,
-    "copies_on_chain": 121
+    "same_truth_table_circuits": 121
    }
   },
   {
@@ -591,7 +591,7 @@
     "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
     "processor_index": 323,
     "circuit_id": 2063,
-    "copies_on_chain": 15
+    "same_truth_table_circuits": 15
    }
   },
   {
@@ -614,7 +614,7 @@
     "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
     "processor_index": 323,
     "circuit_id": 71,
-    "copies_on_chain": 36
+    "same_truth_table_circuits": 36
    }
   },
   {
@@ -645,7 +645,7 @@
     "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
     "processor_index": 275,
     "circuit_id": 19,
-    "copies_on_chain": 4
+    "same_truth_table_circuits": 4
    }
   },
   {
@@ -676,7 +676,7 @@
     "processor": "0x69f663931209096037474d7c20402232e5c762ca",
     "processor_index": 265,
     "circuit_id": 47,
-    "copies_on_chain": 258
+    "same_truth_table_circuits": 258
    }
   },
   {
@@ -707,7 +707,7 @@
     "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
     "processor_index": 323,
     "circuit_id": 352,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -738,7 +738,7 @@
     "processor": "0x69f663931209096037474d7c20402232e5c762ca",
     "processor_index": 265,
     "circuit_id": 487,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -769,7 +769,7 @@
     "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
     "processor_index": 323,
     "circuit_id": 356,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -800,7 +800,7 @@
     "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
     "processor_index": 323,
     "circuit_id": 68,
-    "copies_on_chain": 33
+    "same_truth_table_circuits": 33
    }
   },
   {
@@ -831,7 +831,7 @@
     "processor": "0x6f74553bae997e896ad76bac27401602a01790e8",
     "processor_index": 254,
     "circuit_id": 3,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -862,7 +862,7 @@
     "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
     "processor_index": 323,
     "circuit_id": 427,
-    "copies_on_chain": 22
+    "same_truth_table_circuits": 22
    }
   },
   {
@@ -893,7 +893,7 @@
     "processor": "0x57f319cf056f72f48cf1dbb670f2a3db007aa355",
     "processor_index": 272,
     "circuit_id": 5,
-    "copies_on_chain": 2
+    "same_truth_table_circuits": 2
    }
   },
   {
@@ -924,7 +924,7 @@
     "processor": "0x44bf1283199f080fd3cfaeaa01b8650859fe63b5",
     "processor_index": 177,
     "circuit_id": 1,
-    "copies_on_chain": 2
+    "same_truth_table_circuits": 2
    }
   },
   {
@@ -955,7 +955,7 @@
     "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
     "processor_index": 275,
     "circuit_id": 15,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -986,7 +986,7 @@
     "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
     "processor_index": 275,
     "circuit_id": 32,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -1017,7 +1017,7 @@
     "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
     "processor_index": 275,
     "circuit_id": 29,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -1048,7 +1048,7 @@
     "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
     "processor_index": 275,
     "circuit_id": 25,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -1079,7 +1079,7 @@
     "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
     "processor_index": 275,
     "circuit_id": 21,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -1110,7 +1110,7 @@
     "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
     "processor_index": 275,
     "circuit_id": 24,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -1141,7 +1141,7 @@
     "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
     "processor_index": 275,
     "circuit_id": 23,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -1172,7 +1172,7 @@
     "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
     "processor_index": 275,
     "circuit_id": 20,
-    "copies_on_chain": 2
+    "same_truth_table_circuits": 2
    }
   },
   {
@@ -1203,7 +1203,7 @@
     "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
     "processor_index": 275,
     "circuit_id": 31,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -1234,7 +1234,7 @@
     "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
     "processor_index": 275,
     "circuit_id": 28,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -1265,7 +1265,7 @@
     "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
     "processor_index": 275,
     "circuit_id": 27,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -1296,7 +1296,7 @@
     "processor": "0x7761ce17a2e75c6910f1d5a77e6f66cd9ca1274a",
     "processor_index": 243,
     "circuit_id": 1,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -1327,7 +1327,7 @@
     "processor": "0xb99c7388b6426367e496e902174a631f640729aa",
     "processor_index": 374,
     "circuit_id": 3,
-    "copies_on_chain": 1
+    "same_truth_table_circuits": 1
    }
   },
   {
@@ -1358,7 +1358,7 @@
     "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
     "processor_index": 275,
     "circuit_id": 13,
-    "copies_on_chain": 5
+    "same_truth_table_circuits": 5
    }
   },
   {
@@ -1389,7 +1389,7 @@
     "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
     "processor_index": 323,
     "circuit_id": 933,
-    "copies_on_chain": 45
+    "same_truth_table_circuits": 45
    }
   },
   {
@@ -1420,7 +1420,7 @@
     "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
     "processor_index": 323,
     "circuit_id": 67,
-    "copies_on_chain": 27
+    "same_truth_table_circuits": 27
    }
   },
   {
@@ -1451,7 +1451,7 @@
     "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
     "processor_index": 323,
     "circuit_id": 73,
-    "copies_on_chain": 1555
+    "same_truth_table_circuits": 1555
    }
   },
   {
@@ -1482,7 +1482,7 @@
     "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
     "processor_index": 323,
     "circuit_id": 425,
-    "copies_on_chain": 17
+    "same_truth_table_circuits": 17
    }
   },
   {
@@ -1513,7 +1513,7 @@
     "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
     "processor_index": 323,
     "circuit_id": 135,
-    "copies_on_chain": 20
+    "same_truth_table_circuits": 20
    }
   }
  ]

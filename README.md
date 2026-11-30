@@ -22,7 +22,7 @@ On the **Build your own** page the learner wires up to six NAND gates and export
 
 The daily NAND puzzle rotates through 59 truth tables by UTC date. Wire up to 16 gates, compare your design with par, and keep your best gate count in your browser. Use `daily.html?date=YYYY-MM-DD` to open a specific day. [Play the daily puzzle](daily.html)
 
-Par is the smallest gate count among the X Layer circuits in our read-only 2026-11-30 scan that compute that exact truth table: of 12,009 circuits with readable netlists, the 5,505 without REF or LATCH, with 1 to 4 inputs and at most 4 outputs. Circuits that use REF are not compared, and the theoretical minimum can be lower. **Read the par circuit on X Layer** evaluates each row with read-only requests. The check is free and sends no transaction. [Scanned reference circuits and copy counts](data/daily_puzzles.json)
+Par is the smallest gate count among the X Layer circuits in our read-only 2026-11-30 scan that compute that exact truth table: of 12,009 circuits with readable netlists, the 5,505 without REF or LATCH, with 1 to 4 inputs and at most 4 outputs. Circuits that use REF are not compared, and the theoretical minimum can be lower. **Read the par circuit on X Layer** evaluates each row with read-only requests. The check is free and sends no transaction. [Puzzle data: the par circuit and the number of scanned circuits with each truth table](data/daily_puzzles.json)
 
 ## Who it is for and how we reach them
 
@@ -34,7 +34,9 @@ The official TapeOut canvas is where circuits are designed and taped out. Gate b
 
 ## Business model (plan, not yet validated)
 
-The learner course stays free. Planned revenue: (1) a classroom tier for teachers and schools (cohorts, assignments, progress); (2) sponsored lesson tracks, in which TapeOut ecosystem projects fund lessons built on the processors and circuits they publish. ## Why people would pay and keep using it
+The learner course stays free. Planned revenue: (1) a classroom tier for teachers and schools (cohorts, assignments, progress); (2) sponsored lesson tracks, in which TapeOut ecosystem projects fund lessons built on the processors and circuits they publish.
+
+## Why people would pay and keep using it
 
 Teachers reuse a course every term and save preparation time when answers are checked automatically; sponsors get learners who can read and build circuits on their processors. These are hypotheses we will test with the first classes.
 
