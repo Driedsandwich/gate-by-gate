@@ -18,6 +18,12 @@ TapeOut circuits live in processor contracts, and each processor holds numbered 
 
 On the **Build your own** page the learner wires up to six NAND gates and exports the circuit as a TAP-02 netlist (TapeOut's circuit format) and as a BLIF file. We imported such a BLIF file into the official TapeOut canvas ("导入 BLIF 网表" / Import BLIF netlist), and it passed the canvas's self-check ("自检通过，可流片", ready to tape out), so the learner's next step is the official tape-out flow. In our test the importer turned a 2-gate AND into an 8-gate design.
 
+## Daily puzzle
+
+The daily NAND puzzle rotates through 54 truth tables by UTC date. Wire up to 16 gates, compare your design with par, and keep your best gate count in your browser. Use `daily.html?date=YYYY-MM-DD` to open a specific day. [Play the daily puzzle](daily.html)
+
+Par is the smallest gate count found for that exact truth table among readable NAND-only circuits in the 2026-11-30 X Layer TapeOut scan. The theoretical minimum can be lower. **Read the par circuit on X Layer** evaluates each row with read-only requests. The check is free and sends no transaction. [Scanned reference circuits and copy counts](data/daily_puzzles.json)
+
 ## Who it is for and how we reach them
 
 Students meeting logic gates for the first time, self-taught developers, and the teachers who assign the lessons. The **For teachers** page gives a share link to any lesson and a printable worksheet that lists each lesson's circuit address and id. AI tutors get `lessons.json` and `llms.txt`, which describe how to check a learner's answer with `eval()`. Plan: reach learners through teachers, who bring a whole class at once; through open-source sharing; and through the TapeOut community, whose circuits are made of NAND gates.
@@ -34,7 +40,7 @@ Teachers reuse a course every term and save preparation time when answers are ch
 
 ## What we built during the event and what is next
 
-Built during X Layer TapeOut Accelerate, with AI coding assistance: the 8-lesson course, the on-chain checks, the NAND builder with TAP-02 and BLIF export, the teacher page, the AI-tutor files, and the chain scan that selected the circuits. Next: more lessons beyond the adder, a daily NAND challenge, "graduation" circuits that learners design and tape out themselves, and the first classroom pilots.
+Built during X Layer TapeOut Accelerate with AI coding assistance, Gate by Gate includes the 8-lesson course, the on-chain checks, the NAND builder with TAP-02 and BLIF export, the daily NAND puzzle, the teacher page, the AI-tutor files, and the chain scan that selected the circuits. Next steps include more lessons beyond the adder, "graduation" circuits that learners design and tape out themselves, and the first classroom pilots.
 
 ## Run locally
 
@@ -61,7 +67,7 @@ Append a query string to the lesson page, for example `?lesson=adder_2bit&inputs
 | `lang` | `zh` for Simplified Chinese or `en` for English. |
 | `theme` | `neutral`, `marine`, `clay`, or `dusk`. A valid URL value takes precedence over the saved theme. |
 
-An invalid bit string falls back to the default for that field and prevents the automatic check. An unknown lesson key falls back to the saved or first lesson and discards the linked inputs, prediction, and automatic check. Language and theme also work on the builder and teacher pages.
+An invalid bit string falls back to the default for that field and prevents the automatic check. An unknown lesson key falls back to the saved or first lesson and discards the linked inputs, prediction, and automatic check. Language and theme also work on the builder, daily puzzle, and teacher pages.
 
 ## TapeOut on X Layer
 
@@ -82,16 +88,20 @@ With a recent Node.js release that provides `fetch`, run:
 
 ```sh
 node test/check_lessons.mjs
+node --test test/daily.test.mjs
+node test/check_daily.mjs
 node test/contrast.mjs
 ```
 
 The lesson test checks the RPC's chain ID, fetches both real netlists for every lesson, and compares every input row across the browser engine, on-chain `eval`, and the published truth table. It fails on a mismatch or a request error.
 
+The daily test checks the puzzle data, UTC rotation, and local scoring offline. The daily chain check reads every par circuit's netlist from X Layer and compares every input row across the browser engine, on-chain `eval`, and the puzzle's truth table.
+
 The contrast test reads the CSS palettes and reports the lowest ratio in each group for all four themes. It requires 4.5:1 for regular text and button text, and 3:1 for large text and UI boundaries. [WCAG text contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) · [WCAG non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html)
 
 ## Observed results
 
-Ran both commands on 2026-11-30 JST with Node.js v26.13.0.
+Ran these commands on 2026-11-30 JST with Node.js v22.22.3.
 
 `node test/check_lessons.mjs`
 
@@ -125,6 +135,17 @@ WCAG contrast | lowest ratios by theme
 │ dusk    │ '6.71:1' │ '6.71:1'    │ '12.76:1'  │ '3.92:1'      │
 └─────────┴──────────┴─────────────┴────────────┴───────────────┘
 204 checks | 0 failures
+```
+
+`node test/check_daily.mjs`
+
+```text
+X Layer chain ID 196 | daily puzzles
+┌─────────┬─────────┬──────┬────────────┬────────┐
+│ (index) │ Puzzles │ Rows │ Mismatches │ Errors │
+├─────────┼─────────┼──────┼────────────┼────────┤
+│ Total   │ 54      │ 546  │ 0          │ 0      │
+└─────────┴─────────┴──────┴────────────┴────────┘
 ```
 
 ## Not done

@@ -23,7 +23,7 @@ function spread(index, count, middle, step) {
   return middle + (index - (count - 1) / 2) * step;
 }
 
-export function drawDiagram(host, circuit, title, onInput, connectionList) {
+export function drawDiagram(host, circuit, title, onInput, connectionList, ports = circuit) {
   const depthBySignal = Array(2 + circuit.nIn).fill(0);
   const columns = [[]];
   const usedConstants = new Set(circuit.gates.flat().filter(pin => pin < 2));
@@ -42,8 +42,11 @@ export function drawDiagram(host, circuit, title, onInput, connectionList) {
     circuit.outputs.filter(pin => endDepth - depthBySignal[pin] > 1).length;
   const padding = Math.ceil(skipCount / 2) * 9 + 11;
   const sourceCount = circuit.nIn + usedConstants.size;
-  const maxStack = Math.max(sourceCount, ...columns.map(gates => gates.length), circuit.nOut);
-  const contentHeight = Math.max(177, 64 * maxStack + 30);
+  const gatePitch = 73;
+  const maxGateStack = Math.max(...columns.map(gates => gates.length));
+  const maxStack = Math.max(sourceCount, maxGateStack, circuit.nOut);
+  const gateStackHeight = maxGateStack > 6 ? (maxGateStack - 1) * gatePitch + 88 : 0;
+  const contentHeight = Math.max(177, 64 * maxStack + 30, gateStackHeight);
   const height = contentHeight + padding * 2;
   const width = Math.max(540, 200 + depth * 114);
   const middle = height / 2;
@@ -55,7 +58,7 @@ export function drawDiagram(host, circuit, title, onInput, connectionList) {
   const wrapper = element('div', 'diagram-viewport');
   wrapper.style.setProperty('--diagram-ratio', width + ' / ' + height);
   wrapper.style.setProperty('--diagram-fit', (width / height * 365) + 'px');
-  const compact = depth === 1 && sourceCount < 3;
+  const compact = depth === 1 && sourceCount < 3 && maxGateStack <= 6;
   const minWidth = compact ? 0 : Math.max(375, Math.round(width * 0.81));
   wrapper.dataset.compact = String(compact);
   wrapper.style.setProperty('--diagram-min', minWidth + 'px');
@@ -67,8 +70,8 @@ export function drawDiagram(host, circuit, title, onInput, connectionList) {
   const inputButtons = [];
   const wireSignals = [];
   const lamps = [];
-  const inputLabels = inputNames(circuit);
-  const outputLabels = outputNames(circuit);
+  const inputLabels = inputNames(ports);
+  const outputLabels = outputNames(ports);
   const signalName = pin => {
     if (pin < 2) return format('constant', { bit: pin });
     if (pin < 2 + circuit.nIn) return inputLabels[pin - 2];
@@ -126,7 +129,7 @@ export function drawDiagram(host, circuit, title, onInput, connectionList) {
   for (const list of columns) {
     list.forEach((gate, index) => {
       const x = depth === 1 ? width / 2 : firstX + (gate.depth - 1) * pitch;
-      const y = spread(index, list.length, middle, 73);
+      const y = spread(index, list.length, middle, gatePitch);
       gate.pins.forEach((pin, i) => wire(pin, x - 34, y + (i ? 9 : -9), gate.depth, i, index));
       nodes.append(nand(x, y, gate.index + 1));
       sources.set(gate.signal, { x: x + 26, y, lane: index, count: list.length });

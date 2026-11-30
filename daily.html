@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gate by Gate</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/theme.css">
+  <link rel="stylesheet" href="./css/site.css">
+  <script type="module" src="./js/daily-page.mjs"></script>
+</head>
+<body>
+  <div id="shell"></div>
+  <main class="frame page" id="main" tabindex="-1">
+    <div class="page-heading">
+      <div><h1 data-copy="dailyTitle"></h1><p id="daily-puzzle" hidden></p></div>
+      <button type="button" class="button secondary help" data-help><span aria-hidden="true">?</span> <span data-copy="help"></span></button>
+    </div>
+    <div class="page-status" id="daily-status" role="status"></div>
+    <div class="build-grid daily-grid" id="daily-grid" hidden>
+      <section class="panel build-side" aria-labelledby="target-title">
+        <h2 id="target-title" data-copy="targetTable"></h2>
+        <p class="build-note" id="daily-par"></p>
+        <p class="build-note" id="daily-ports"></p>
+        <div class="table-scroll" id="target-table" role="region" aria-labelledby="target-title" tabindex="0"></div>
+        <div class="daily-check">
+          <button class="button secondary" type="button" id="check-par" aria-describedby="check-help"></button>
+          <p class="check-help" id="check-help" data-copy="checkHelp"></p>
+          <p class="build-note" id="chain-status" role="status"></p>
+        </div>
+      </section>
+      <section class="panel builder" aria-labelledby="builder-title">
+        <div class="build-toolbar">
+          <h2 id="builder-title" data-copy="buildCircuit"></h2>
+          <div class="build-actions">
+            <button class="button primary" type="button" id="add-gate"><span aria-hidden="true">+</span><span data-copy="addGate"></span></button>
+            <button class="button secondary" type="button" id="remove-gate" data-copy="removeGate"></button>
+          </div>
+        </div>
+        <div role="status" aria-atomic="true">
+          <p class="build-note" id="target-match"></p>
+          <p class="verdict" id="daily-verdict"></p>
+        </div>
+        <p class="build-note" id="daily-best" hidden></p>
+        <div class="daily-actions" id="daily-actions" hidden>
+          <div class="build-actions">
+            <button class="button primary" id="copy-result" type="button" data-copy="copyResult"></button>
+            <a class="button secondary" id="export-blif" download="daily-circuit.blif" data-copy="downloadBlif"></a>
+          </div>
+          <textarea class="text-field daily-result-text" id="result-text" rows="3" readonly
+            data-label="dailyResultText" spellcheck="false" autocapitalize="off" hidden></textarea>
+          <p class="copy-status" id="copy-status" role="status"></p>
+        </div>
+        <div class="build-toolbar">
+          <h3 data-copy="wiring"></h3>
+          <span class="count" id="gate-use"></span>
+        </div>
+        <div class="gate-wiring" id="wiring"></div>
+        <p class="build-note" id="output-rule"></p>
+        <div class="circuit-pane">
+          <div class="circuit-head"><h3 data-copy="circuit"></h3></div>
+          <div class="circuit-scroll" id="diagram"></div>
+          <div class="circuit-legend">
+            <span><i class="legend-zero" aria-hidden="true"></i><span data-copy="logic0"></span></span>
+            <span><i class="legend-one" aria-hidden="true"></i><span data-copy="logic1"></span></span>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer id="footer"></footer>
+</body>
+</html>

@@ -10,6 +10,7 @@ The static course teaches combinational digital logic in English and Simplified 
 - [Lesson interface](./index.html): Live netlists, predictions, and results with the circuit ID and contract address. Each interactive lesson uses the first entry in its `circuits` array.
 - [Teacher worksheet](./teacher.html): Printable blank truth tables and the same processor addresses and circuit IDs used by the lesson interface.
 - [NAND builder](./build.html): Local-only design with TAP-02 hex export.
+- [Daily NAND puzzle](./daily.html) offers a different truth table each UTC day, local scoring, and a read-only check of the reference circuit. [Puzzle data](./data/daily_puzzles.json) gives the reference found by the 2026-11-30 scan for each truth table.
 - [TAP-02 specification](https://github.com/TapeOutProtocol/TAPs/blob/main/TAPs/TAP-02.md): Netlist records, bit packing, and processor ABI.
 - [Read-only client](./js/engine/xlayer.mjs): Dependency-free ES module for `netlist` and `eval`.
 

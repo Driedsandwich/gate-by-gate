@@ -433,6 +433,12 @@ dialog::backdrop { background: var(--scrim); }
 .glossary dd { margin: 0; color: var(--muted); }
 
 .build-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr); gap: 16px; align-items: start; }
+.daily-grid { grid-template-columns: minmax(290px, 1fr) minmax(0, 2fr); }
+.daily-grid .circuit-scroll { max-height: 370px; }
+.daily-grid .table-scroll { margin-top: 12px; }
+.daily-check, .daily-actions { margin-top: 12px; }
+.daily-result-text { margin-top: 8px; resize: vertical; }
+.daily-grid .build-toolbar:first-child { margin-top: 0; }
 .builder, .build-side, .teacher-tools, .worksheet { padding: 22px; }
 .builder .circuit-pane { margin-block: 14px 20px; }
 .builder .diagram-viewport { max-width: var(--diagram-fit); margin-inline: auto; }
@@ -483,6 +489,9 @@ dialog::backdrop { background: var(--scrim); }
   .lesson-item { gap: 8px; padding-inline: 8px; }
 }
 @media (max-width: 900px) {
+  .masthead-inner { flex-wrap: wrap; gap: 8px; padding-block: 10px; }
+  .site-nav { order: 3; width: 100%; gap: 3px; flex-wrap: wrap; }
+  .site-nav a { padding-inline: 10px; }
   .course-grid { grid-template-columns: minmax(0, 1fr) minmax(205px, 0.44fr); }
   .outline { grid-column: 1 / -1; padding: 16px; }
   .outline h2, .progress-block { margin-inline: 0; }
@@ -494,9 +503,6 @@ dialog::backdrop { background: var(--scrim); }
   .frame { width: calc(100% - 28px); }
   .notice { padding-inline: 10px; }
   .notice-read { margin-inline-start: 0; }
-  .masthead-inner { flex-wrap: wrap; gap: 8px; padding-block: 10px; }
-  .site-nav { order: 3; width: 100%; gap: 3px; }
-  .site-nav a { padding-inline: 10px; }
   .brand { font-size: 1.1rem; gap: 7px; }
   .brand svg { width: 33px; height: 33px; }
   .site-controls { gap: 5px; }
@@ -506,6 +512,8 @@ dialog::backdrop { background: var(--scrim); }
   .page-heading { align-items: start; flex-direction: column; gap: 10px; margin-bottom: 18px; }
   .page-heading p { font-size: 0.85rem; }
   .course-grid, .build-grid, .worksheet-grid { grid-template-columns: 1fr; }
+  .daily-grid { grid-template-columns: minmax(0, 1fr); }
+  .daily-grid .table-scroll { max-height: 270px; }
   .lesson-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
   .lesson-item { gap: 4px; padding-inline: 5px; font-size: 0.76rem; }
   .lesson-index { font-size: 0.62rem; }

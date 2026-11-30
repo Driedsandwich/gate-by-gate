@@ -31,11 +31,13 @@ export function applyText(root = document) {
   root.querySelectorAll('[data-label]').forEach(node => { node.setAttribute('aria-label', t[node.dataset.label]); });
 }
 
-export function inputNames({ nIn }) {
+export function inputNames({ nIn, inputLabels }) {
+  if (inputLabels) return inputLabels;
   return nIn === 4 ? ['a0', 'a1', 'b0', 'b1'] : ['A', 'B', 'C'].slice(0, nIn);
 }
 
-export function outputNames({ nOut }) {
+export function outputNames({ nOut, outputLabels }) {
+  if (outputLabels) return outputLabels;
   if (nOut === 3) return ['sum0', 'sum1', 'carry'];
   return nOut === 1 ? [t.y] : [t.sum, t.carry];
 }
@@ -66,6 +68,7 @@ export async function copyText(field) {
     await navigator.clipboard.writeText(field.value);
     return true;
   } catch {
+    field.hidden = false;
     field.focus();
     field.select();
     return false;
@@ -91,6 +94,7 @@ export function initShell(page, onLanguage) {
         <nav class="site-nav">
           <a href="./" data-page="course" data-copy="course"></a>
           <a href="./build.html" data-page="build" data-copy="build"></a>
+          <a href="./daily.html" data-page="daily" data-copy="daily"></a>
           <a href="./teacher.html" data-page="teacher" data-copy="teacher"></a>
         </nav>
         <div class="site-controls">

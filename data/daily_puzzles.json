@@ -1,0 +1,1365 @@
+{
+ "source": "Every readable X Layer TapeOut circuit without REF or LATCH and with 1 to 4 inputs, at most 4 outputs and at most 16 gates in the best copy, scanned read-only on 2026-11-30 (circuit-ci index). par = fewest gates among real on-chain circuits with exactly this truth table.",
+ "chain": {
+  "name": "X Layer",
+  "chainId": 196
+ },
+ "puzzles": [
+  {
+   "key": "not_33aa2521",
+   "name": "NOT",
+   "nIn": 1,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "1",
+    "0"
+   ],
+   "par": {
+    "gates": 1,
+    "processor": "0xe0ef4fffd869cbd24b2f83e6d2d83109937e05ff",
+    "processor_index": 2,
+    "circuit_id": 23,
+    "copies_on_chain": 45
+   }
+  },
+  {
+   "key": "mystery_920ac27e",
+   "name": null,
+   "nIn": 1,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "1",
+    "1"
+   ],
+   "par": {
+    "gates": 1,
+    "processor": "0x70c9a34e612e485960f602d3fca9c417fac5cc48",
+    "processor_index": 49,
+    "circuit_id": 1,
+    "copies_on_chain": 38
+   }
+  },
+  {
+   "key": "buffer_ead090db",
+   "name": "BUFFER",
+   "nIn": 1,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "0",
+    "1"
+   ],
+   "par": {
+    "gates": 2,
+    "processor": "0x526b96238cc418d909005e2e2d79e327da4bd0f7",
+    "processor_index": 29,
+    "circuit_id": 3,
+    "copies_on_chain": 18
+   }
+  },
+  {
+   "key": "mystery_affca36d",
+   "name": null,
+   "nIn": 2,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "1",
+    "0",
+    "1",
+    "0"
+   ],
+   "par": {
+    "gates": 1,
+    "processor": "0x7995b5bf48adb2b893f12a1ef32d8db23d88da1e",
+    "processor_index": 131,
+    "circuit_id": 2,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "nand_67b8df52",
+   "name": "NAND",
+   "nIn": 2,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "1",
+    "1",
+    "1",
+    "0"
+   ],
+   "par": {
+    "gates": 1,
+    "processor": "0x839bdd6fa7a66416a609a735e11de5411b98574e",
+    "processor_index": 0,
+    "circuit_id": 105,
+    "copies_on_chain": 634
+   }
+  },
+  {
+   "key": "mystery_3e8e9492",
+   "name": null,
+   "nIn": 2,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "par": {
+    "gates": 1,
+    "processor": "0x7995b5bf48adb2b893f12a1ef32d8db23d88da1e",
+    "processor_index": 131,
+    "circuit_id": 3,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "and_022a1e45",
+   "name": "AND",
+   "nIn": 2,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   "par": {
+    "gates": 2,
+    "processor": "0x73153e5fd2acac604d49d6ca9fea27b750718f22",
+    "processor_index": 101,
+    "circuit_id": 5,
+    "copies_on_chain": 9
+   }
+  },
+  {
+   "key": "mystery_f6d4e2ec",
+   "name": null,
+   "nIn": 2,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "1",
+    "0",
+    "1",
+    "1"
+   ],
+   "par": {
+    "gates": 2,
+    "processor": "0x57f319cf056f72f48cf1dbb670f2a3db007aa355",
+    "processor_index": 272,
+    "circuit_id": 21,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "or_bb884b5e",
+   "name": "OR",
+   "nIn": 2,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "0",
+    "1",
+    "1",
+    "1"
+   ],
+   "par": {
+    "gates": 3,
+    "processor": "0x7995b5bf48adb2b893f12a1ef32d8db23d88da1e",
+    "processor_index": 131,
+    "circuit_id": 6,
+    "copies_on_chain": 6
+   }
+  },
+  {
+   "key": "xor_ed155b4e",
+   "name": "XOR",
+   "nIn": 2,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "0",
+    "1",
+    "1",
+    "0"
+   ],
+   "par": {
+    "gates": 4,
+    "processor": "0x839bdd6fa7a66416a609a735e11de5411b98574e",
+    "processor_index": 0,
+    "circuit_id": 1,
+    "copies_on_chain": 8
+   }
+  },
+  {
+   "key": "nor_c953aa2b",
+   "name": "NOR",
+   "nIn": 2,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "1",
+    "0",
+    "0",
+    "0"
+   ],
+   "par": {
+    "gates": 4,
+    "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+    "processor_index": 323,
+    "circuit_id": 52,
+    "copies_on_chain": 2
+   }
+  },
+  {
+   "key": "xnor_3d76844b",
+   "name": "XNOR",
+   "nIn": 2,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "1",
+    "0",
+    "0",
+    "1"
+   ],
+   "par": {
+    "gates": 5,
+    "processor": "0x7995b5bf48adb2b893f12a1ef32d8db23d88da1e",
+    "processor_index": 131,
+    "circuit_id": 16,
+    "copies_on_chain": 6
+   }
+  },
+  {
+   "key": "mystery_f3bad4bb",
+   "name": null,
+   "nIn": 2,
+   "nOut": 2,
+   "truth_table_lsb_first": [
+    "11",
+    "01",
+    "10",
+    "00"
+   ],
+   "par": {
+    "gates": 2,
+    "processor": "0x7995b5bf48adb2b893f12a1ef32d8db23d88da1e",
+    "processor_index": 131,
+    "circuit_id": 5,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "mystery_df533a7c",
+   "name": null,
+   "nIn": 2,
+   "nOut": 2,
+   "truth_table_lsb_first": [
+    "00",
+    "10",
+    "00",
+    "01"
+   ],
+   "par": {
+    "gates": 4,
+    "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+    "processor_index": 323,
+    "circuit_id": 60,
+    "copies_on_chain": 2
+   }
+  },
+  {
+   "key": "half_adder_238f4eb4",
+   "name": "HALF_ADDER(sum,carry)",
+   "nIn": 2,
+   "nOut": 2,
+   "truth_table_lsb_first": [
+    "00",
+    "10",
+    "10",
+    "01"
+   ],
+   "par": {
+    "gates": 5,
+    "processor": "0xca6fa40e0b548aba9132f3f5050ee4c4c5eb7340",
+    "processor_index": 39,
+    "circuit_id": 2,
+    "copies_on_chain": 21
+   }
+  },
+  {
+   "key": "mystery_06d363b8",
+   "name": null,
+   "nIn": 2,
+   "nOut": 2,
+   "truth_table_lsb_first": [
+    "00",
+    "10",
+    "11",
+    "00"
+   ],
+   "par": {
+    "gates": 5,
+    "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+    "processor_index": 323,
+    "circuit_id": 64,
+    "copies_on_chain": 2
+   }
+  },
+  {
+   "key": "mystery_3d62d89b",
+   "name": null,
+   "nIn": 2,
+   "nOut": 2,
+   "truth_table_lsb_first": [
+    "10",
+    "10",
+    "10",
+    "01"
+   ],
+   "par": {
+    "gates": 6,
+    "processor": "0x7995b5bf48adb2b893f12a1ef32d8db23d88da1e",
+    "processor_index": 131,
+    "circuit_id": 12,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "mystery_59578f4d",
+   "name": null,
+   "nIn": 2,
+   "nOut": 4,
+   "truth_table_lsb_first": [
+    "1000",
+    "0010",
+    "0100",
+    "0001"
+   ],
+   "par": {
+    "gates": 10,
+    "processor": "0xe2a6c6393b5a8b99cb481035eb8e244c66641cd7",
+    "processor_index": 333,
+    "circuit_id": 16,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "mystery_9742ece5",
+   "name": null,
+   "nIn": 3,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "0",
+    "0",
+    "1",
+    "0"
+   ],
+   "par": {
+    "gates": 3,
+    "processor": "0x9e2849c04a513fe64db07521cbe52d078d905c0e",
+    "processor_index": 414,
+    "circuit_id": 12,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "mystery_3af5332f",
+   "name": null,
+   "nIn": 3,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   "par": {
+    "gates": 4,
+    "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
+    "processor_index": 275,
+    "circuit_id": 9,
+    "copies_on_chain": 11
+   }
+  },
+  {
+   "key": "mystery_12af4599",
+   "name": null,
+   "nIn": 3,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "0",
+    "0",
+    "1",
+    "0",
+    "0",
+    "1",
+    "1",
+    "1"
+   ],
+   "par": {
+    "gates": 4,
+    "processor": "0x9e2849c04a513fe64db07521cbe52d078d905c0e",
+    "processor_index": 414,
+    "circuit_id": 11,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "mystery_96b1ed2d",
+   "name": null,
+   "nIn": 3,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "0",
+    "1",
+    "0",
+    "1",
+    "0",
+    "0",
+    "1",
+    "1"
+   ],
+   "par": {
+    "gates": 4,
+    "processor": "0xca6fa40e0b548aba9132f3f5050ee4c4c5eb7340",
+    "processor_index": 39,
+    "circuit_id": 3,
+    "copies_on_chain": 18
+   }
+  },
+  {
+   "key": "mystery_5b5bc460",
+   "name": null,
+   "nIn": 3,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0"
+   ],
+   "par": {
+    "gates": 5,
+    "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
+    "processor_index": 275,
+    "circuit_id": 18,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "mystery_324eff38",
+   "name": null,
+   "nIn": 3,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "1",
+    "1",
+    "0",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "par": {
+    "gates": 5,
+    "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
+    "processor_index": 275,
+    "circuit_id": 17,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "mystery_98a2d6a4",
+   "name": null,
+   "nIn": 3,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "1",
+    "1",
+    "1"
+   ],
+   "par": {
+    "gates": 6,
+    "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
+    "processor_index": 275,
+    "circuit_id": 6,
+    "copies_on_chain": 9
+   }
+  },
+  {
+   "key": "mystery_2cc4c4e5",
+   "name": null,
+   "nIn": 3,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "0",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "par": {
+    "gates": 6,
+    "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
+    "processor_index": 275,
+    "circuit_id": 10,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "mystery_08f55866",
+   "name": null,
+   "nIn": 3,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "1",
+    "0",
+    "1",
+    "0",
+    "1",
+    "0",
+    "1",
+    "1"
+   ],
+   "par": {
+    "gates": 6,
+    "processor": "0x6f74553bae997e896ad76bac27401602a01790e8",
+    "processor_index": 254,
+    "circuit_id": 4,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "full_adder_b808f2e0",
+   "name": "FULL_ADDER(sum,carry)",
+   "nIn": 3,
+   "nOut": 2,
+   "truth_table_lsb_first": [
+    "00",
+    "10",
+    "10",
+    "01",
+    "10",
+    "01",
+    "01",
+    "11"
+   ],
+   "par": {
+    "gates": 9,
+    "processor": "0xca6fa40e0b548aba9132f3f5050ee4c4c5eb7340",
+    "processor_index": 39,
+    "circuit_id": 1,
+    "copies_on_chain": 97
+   }
+  },
+  {
+   "key": "mystery_a794d510",
+   "name": null,
+   "nIn": 3,
+   "nOut": 2,
+   "truth_table_lsb_first": [
+    "00",
+    "10",
+    "11",
+    "00",
+    "11",
+    "00",
+    "01",
+    "11"
+   ],
+   "par": {
+    "gates": 12,
+    "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+    "processor_index": 323,
+    "circuit_id": 70,
+    "copies_on_chain": 2
+   }
+  },
+  {
+   "key": "mystery_d5e709e7",
+   "name": null,
+   "nIn": 3,
+   "nOut": 4,
+   "truth_table_lsb_first": [
+    "0000",
+    "0000",
+    "0000",
+    "0000",
+    "1000",
+    "0100",
+    "0010",
+    "0001"
+   ],
+   "par": {
+    "gates": 13,
+    "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+    "processor_index": 323,
+    "circuit_id": 71,
+    "copies_on_chain": 2
+   }
+  },
+  {
+   "key": "mystery_ecbda7f2",
+   "name": null,
+   "nIn": 4,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "par": {
+    "gates": 1,
+    "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
+    "processor_index": 275,
+    "circuit_id": 19,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "mystery_b2b8fa7d",
+   "name": null,
+   "nIn": 4,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "par": {
+    "gates": 3,
+    "processor": "0x69f663931209096037474d7c20402232e5c762ca",
+    "processor_index": 265,
+    "circuit_id": 47,
+    "copies_on_chain": 20
+   }
+  },
+  {
+   "key": "mystery_7dcf0e7b",
+   "name": null,
+   "nIn": 4,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "par": {
+    "gates": 10,
+    "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+    "processor_index": 323,
+    "circuit_id": 68,
+    "copies_on_chain": 4
+   }
+  },
+  {
+   "key": "mystery_0245380e",
+   "name": null,
+   "nIn": 4,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "par": {
+    "gates": 12,
+    "processor": "0x6f74553bae997e896ad76bac27401602a01790e8",
+    "processor_index": 254,
+    "circuit_id": 3,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "mystery_e0ac2897",
+   "name": null,
+   "nIn": 4,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   "par": {
+    "gates": 12,
+    "processor": "0x57f319cf056f72f48cf1dbb670f2a3db007aa355",
+    "processor_index": 272,
+    "circuit_id": 5,
+    "copies_on_chain": 2
+   }
+  },
+  {
+   "key": "mystery_68740038",
+   "name": null,
+   "nIn": 4,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "1",
+    "1",
+    "1",
+    "0",
+    "1",
+    "0",
+    "1",
+    "0",
+    "1",
+    "0",
+    "1",
+    "0",
+    "1",
+    "0",
+    "1",
+    "0"
+   ],
+   "par": {
+    "gates": 15,
+    "processor": "0x44bf1283199f080fd3cfaeaa01b8650859fe63b5",
+    "processor_index": 177,
+    "circuit_id": 1,
+    "copies_on_chain": 2
+   }
+  },
+  {
+   "key": "mystery_16ab02a0",
+   "name": null,
+   "nIn": 4,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "1",
+    "1",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   "par": {
+    "gates": 16,
+    "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
+    "processor_index": 275,
+    "circuit_id": 15,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "mystery_30d98c10",
+   "name": null,
+   "nIn": 4,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "0",
+    "0",
+    "1",
+    "0",
+    "1",
+    "0",
+    "1",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0"
+   ],
+   "par": {
+    "gates": 16,
+    "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
+    "processor_index": 275,
+    "circuit_id": 32,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "mystery_e8b203e9",
+   "name": null,
+   "nIn": 4,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "0",
+    "1",
+    "0",
+    "0",
+    "1",
+    "1",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "0"
+   ],
+   "par": {
+    "gates": 16,
+    "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
+    "processor_index": 275,
+    "circuit_id": 29,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "mystery_468c6ab5",
+   "name": null,
+   "nIn": 4,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "0",
+    "1",
+    "1",
+    "1",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "par": {
+    "gates": 16,
+    "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
+    "processor_index": 275,
+    "circuit_id": 25,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "mystery_448f6ac8",
+   "name": null,
+   "nIn": 4,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "0",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "1",
+    "1",
+    "1"
+   ],
+   "par": {
+    "gates": 16,
+    "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
+    "processor_index": 275,
+    "circuit_id": 21,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "mystery_ac7a9825",
+   "name": null,
+   "nIn": 4,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "1",
+    "1",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0"
+   ],
+   "par": {
+    "gates": 16,
+    "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
+    "processor_index": 275,
+    "circuit_id": 24,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "mystery_6f4acbf3",
+   "name": null,
+   "nIn": 4,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "1",
+    "0",
+    "1",
+    "1",
+    "0",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "par": {
+    "gates": 16,
+    "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
+    "processor_index": 275,
+    "circuit_id": 23,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "mystery_115e1e3c",
+   "name": null,
+   "nIn": 4,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "1",
+    "0",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "0",
+    "0",
+    "1",
+    "0",
+    "1",
+    "0",
+    "1",
+    "1"
+   ],
+   "par": {
+    "gates": 16,
+    "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
+    "processor_index": 275,
+    "circuit_id": 20,
+    "copies_on_chain": 2
+   }
+  },
+  {
+   "key": "mystery_11d98d09",
+   "name": null,
+   "nIn": 4,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "1",
+    "1",
+    "0",
+    "1",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "par": {
+    "gates": 16,
+    "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
+    "processor_index": 275,
+    "circuit_id": 31,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "mystery_e5fa181d",
+   "name": null,
+   "nIn": 4,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "1",
+    "1",
+    "0",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "0",
+    "1",
+    "0",
+    "0",
+    "1",
+    "1",
+    "0",
+    "1"
+   ],
+   "par": {
+    "gates": 16,
+    "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
+    "processor_index": 275,
+    "circuit_id": 28,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "mystery_e183f8ea",
+   "name": null,
+   "nIn": 4,
+   "nOut": 1,
+   "truth_table_lsb_first": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "0",
+    "1",
+    "1",
+    "1",
+    "0",
+    "1",
+    "1",
+    "1",
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   "par": {
+    "gates": 16,
+    "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
+    "processor_index": 275,
+    "circuit_id": 27,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "mystery_3a21c8cf",
+   "name": null,
+   "nIn": 4,
+   "nOut": 2,
+   "truth_table_lsb_first": [
+    "00",
+    "00",
+    "00",
+    "00",
+    "00",
+    "10",
+    "00",
+    "10",
+    "00",
+    "00",
+    "00",
+    "11",
+    "00",
+    "10",
+    "00",
+    "11"
+   ],
+   "par": {
+    "gates": 8,
+    "processor": "0x7761ce17a2e75c6910f1d5a77e6f66cd9ca1274a",
+    "processor_index": 243,
+    "circuit_id": 1,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "mystery_a7df1afb",
+   "name": null,
+   "nIn": 4,
+   "nOut": 3,
+   "truth_table_lsb_first": [
+    "111",
+    "111",
+    "111",
+    "011",
+    "111",
+    "111",
+    "101",
+    "001",
+    "111",
+    "111",
+    "111",
+    "011",
+    "110",
+    "110",
+    "100",
+    "000"
+   ],
+   "par": {
+    "gates": 9,
+    "processor": "0xb99c7388b6426367e496e902174a631f640729aa",
+    "processor_index": 374,
+    "circuit_id": 3,
+    "copies_on_chain": 1
+   }
+  },
+  {
+   "key": "adder_2bit_0e95f98d",
+   "name": "ADDER_2BIT(a=in0..1,b=in2..3,LSB first)",
+   "nIn": 4,
+   "nOut": 3,
+   "truth_table_lsb_first": [
+    "000",
+    "100",
+    "010",
+    "110",
+    "100",
+    "010",
+    "110",
+    "001",
+    "010",
+    "110",
+    "001",
+    "101",
+    "110",
+    "001",
+    "101",
+    "011"
+   ],
+   "par": {
+    "gates": 14,
+    "processor": "0xb04eb79d1a5eecaabaaff7b77d7c27578ee693ff",
+    "processor_index": 275,
+    "circuit_id": 13,
+    "copies_on_chain": 5
+   }
+  },
+  {
+   "key": "mystery_f01a4998",
+   "name": null,
+   "nIn": 4,
+   "nOut": 4,
+   "truth_table_lsb_first": [
+    "0000",
+    "0001",
+    "0010",
+    "0011",
+    "0100",
+    "0101",
+    "0110",
+    "0111",
+    "1000",
+    "1001",
+    "1010",
+    "1011",
+    "1100",
+    "1101",
+    "1110",
+    "1111"
+   ],
+   "par": {
+    "gates": 8,
+    "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+    "processor_index": 323,
+    "circuit_id": 67,
+    "copies_on_chain": 2
+   }
+  },
+  {
+   "key": "mystery_12eba641",
+   "name": null,
+   "nIn": 4,
+   "nOut": 4,
+   "truth_table_lsb_first": [
+    "0000",
+    "1000",
+    "1100",
+    "0100",
+    "0110",
+    "1110",
+    "1010",
+    "0010",
+    "0011",
+    "1011",
+    "1111",
+    "0111",
+    "0101",
+    "1101",
+    "1001",
+    "0001"
+   ],
+   "par": {
+    "gates": 13,
+    "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+    "processor_index": 323,
+    "circuit_id": 73,
+    "copies_on_chain": 2
+   }
+  },
+  {
+   "key": "mystery_0939af72",
+   "name": null,
+   "nIn": 4,
+   "nOut": 4,
+   "truth_table_lsb_first": [
+    "1000",
+    "0100",
+    "1100",
+    "0010",
+    "1010",
+    "0110",
+    "1110",
+    "0001",
+    "1001",
+    "0101",
+    "1101",
+    "0011",
+    "1011",
+    "0111",
+    "1111",
+    "0000"
+   ],
+   "par": {
+    "gates": 15,
+    "processor": "0x99081e1d0ce916cd5b2c53e769dfc3b000bfe9a4",
+    "processor_index": 417,
+    "circuit_id": 12,
+    "copies_on_chain": 4
+   }
+  },
+  {
+   "key": "mystery_ef66afb7",
+   "name": null,
+   "nIn": 4,
+   "nOut": 4,
+   "truth_table_lsb_first": [
+    "1111",
+    "0000",
+    "1000",
+    "0100",
+    "1100",
+    "0010",
+    "1010",
+    "0110",
+    "1110",
+    "0001",
+    "1001",
+    "0101",
+    "1101",
+    "0011",
+    "1011",
+    "0111"
+   ],
+   "par": {
+    "gates": 16,
+    "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+    "processor_index": 323,
+    "circuit_id": 135,
+    "copies_on_chain": 1
+   }
+  }
+ ]
+}

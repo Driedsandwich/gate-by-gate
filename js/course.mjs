@@ -263,7 +263,9 @@ function renderAdvance() {
   } else {
     const link = element('a', 'button secondary', t.openBuilder + ' →');
     link.href = './build.html';
-    area.append(link);
+    const daily = element('a', 'button secondary', t.openDaily + ' →');
+    daily.href = './daily.html';
+    area.append(link, daily);
   }
 }
 
