@@ -20,13 +20,13 @@ On the **Build your own** page the learner wires up to six NAND gates and export
 
 ## Daily puzzle
 
-The daily NAND puzzle rotates through 59 truth tables by UTC date. Wire up to 16 gates, compare your design with par, and keep your best gate count in your browser. Use `daily.html?date=YYYY-MM-DD` to open a specific day. [Play the daily puzzle](daily.html)
+The daily NAND puzzle rotates through 59 truth tables by UTC date. Wire up to 16 gates, compare your design with par, and keep your best gate count in your browser. Use `daily.html?date=YYYY-MM-DD` to open a specific day. [Play the daily puzzle](https://driedsandwich.github.io/gate-by-gate/daily.html)
 
 Par is the smallest gate count among the X Layer circuits in our read-only 2026-11-30 scan that compute that exact truth table: of 12,009 circuits with readable netlists, the 5,505 without REF or LATCH, with 1 to 4 inputs and at most 4 outputs. Circuits that use REF are not compared, and the theoretical minimum can be lower. **Read the par circuit on X Layer** evaluates each row with read-only requests. The check is free and sends no transaction. [Puzzle data: the par circuit and the number of scanned circuits with each truth table](data/daily_puzzles.json)
 
 ## Who it is for and how we reach them
 
-Students meeting logic gates for the first time, self-taught developers, and the teachers who assign the lessons. The **For teachers** page gives a share link to any lesson and a printable worksheet that lists each lesson's circuit address and id. AI tutors get `lessons.json` and `llms.txt`, which describe how to check a learner's answer with `eval()`. Plan: reach learners through teachers, who bring a whole class at once; through open-source sharing; and through the TapeOut community, whose circuits are made of NAND gates.
+Students meeting logic gates for the first time, self-taught developers, and the teachers who assign the lessons. The **For teachers** page gives a share link to the course (add a lesson key such as `?lesson=adder_2bit` to open one lesson) and a printable worksheet that lists each lesson's circuit address and id. AI tutors get `lessons.json` and `llms.txt`, which describe how to check a learner's answer with `eval()`. Plan: reach learners through teachers, who bring a whole class at once; through open-source sharing; and through the TapeOut community, whose circuits are made of NAND gates.
 
 ## How it differs from existing tools
 
