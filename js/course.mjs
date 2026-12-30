@@ -31,11 +31,34 @@ function rowKey(entry, row) {
   return circuitKey(entry) + '/' + row;
 }
 
-function recordFor(entry, row) {
-  const record = progress[rowKey(entry, row)];
+function validRecord(entry, record) {
   const validBits = value => typeof value === 'string' && value.length === entry.nOut && /^[01]+$/.test(value);
   return record && validBits(record.chain) && validBits(record.local) && validBits(record.prediction) &&
-    Number.isFinite(record.time) && Math.abs(record.time) <= 8.64e15 ? record : null;
+    Number.isFinite(record.time) && Math.abs(record.time) <= 8.64e15;
+}
+
+function recordFor(entry, row) {
+  const record = progress[rowKey(entry, row)];
+  return validRecord(entry, record) ? record : null;
+}
+
+async function saveCheck(entry, record) {
+  function save() {
+    const entries = new Map(course.lessons.map(lesson => [circuitKey(lesson.circuits[0]), lesson.circuits[0]]));
+    for (const [key, saved] of Object.entries(readProgress())) {
+      const circuit = entries.get(key.slice(0, key.lastIndexOf('/')));
+      const current = progress[key];
+      if (circuit && !validRecord(circuit, saved)) continue;
+      if (!current || (circuit && !validRecord(circuit, current)) || saved?.time > current.time) progress[key] = saved;
+    }
+    progress[rowKey(entry, record.row)] = record;
+    store('progress', JSON.stringify(progress));
+  }
+
+  try {
+    if (navigator.locks) return await navigator.locks.request('gate-school:progress', save);
+  } catch { /* Storage can still work where Web Locks are unavailable. */ }
+  save();
 }
 
 function checkedCount(entry) {
@@ -85,6 +108,10 @@ function updateProgress() {
 function setInputs(inputs) {
   active.inputs = inputs;
   active.prediction.fill(null);
+  resetCheck();
+}
+
+function resetCheck() {
   active.pending = false;
   active.checkError = false;
   active.revealed = null;
@@ -130,7 +157,7 @@ function renderPrediction() {
       input.value = String(bit);
       input.addEventListener('change', () => {
         active.prediction[i] = bit;
-        updatePrediction();
+        resetCheck();
       });
       label.append(input, element('span', '', bit));
       choices.append(label);
@@ -382,6 +409,7 @@ async function check(userInitiated = false) {
   const local = evaluate(state.circuit, input);
   state.pending = true;
   state.checkError = false;
+  state.receipt = null;
   state.revealed = local;
   updateInputs();
   updatePrediction();
@@ -391,8 +419,7 @@ async function check(userInitiated = false) {
     const chainBits = unpack(chain, entry.nOut);
     if (hex(chain) !== hex(pack(chainBits))) throw new Error('Invalid packed output');
     const record = { row, prediction, chain: chainBits.join(''), local: local.outputBits.join(''), time: Date.now() };
-    progress[rowKey(entry, row)] = record;
-    store('progress', JSON.stringify(progress));
+    await saveCheck(entry, record);
     updateProgress();
     renderTruth();
     renderAdvance();
