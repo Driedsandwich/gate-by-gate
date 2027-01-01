@@ -42,8 +42,14 @@ function recordFor(entry, row) {
   return validRecord(entry, record) ? record : null;
 }
 
-async function saveCheck(entry, record) {
+let submissions = 0;
+const savedSubmission = new Map();
+
+async function saveCheck(entry, record, submission) {
+  const key = rowKey(entry, record.row);
   function save() {
+    // Checks can finish out of order. An older one must not replace a newer answer for the same row.
+    if (savedSubmission.get(key) > submission) return;
     const entries = new Map(course.lessons.map(lesson => [circuitKey(lesson.circuits[0]), lesson.circuits[0]]));
     for (const [key, saved] of Object.entries(readProgress())) {
       const circuit = entries.get(key.slice(0, key.lastIndexOf('/')));
@@ -51,7 +57,8 @@ async function saveCheck(entry, record) {
       if (circuit && !validRecord(circuit, saved)) continue;
       if (!current || (circuit && !validRecord(circuit, current)) || saved?.time > current.time) progress[key] = saved;
     }
-    progress[rowKey(entry, record.row)] = record;
+    progress[key] = record;
+    savedSubmission.set(key, submission);
     store('progress', JSON.stringify(progress));
   }
 
@@ -403,6 +410,7 @@ async function check(userInitiated = false) {
   const state = active;
   const { entry } = state;
   const request = ++state.request;
+  const submission = ++submissions;
   const input = pack(state.inputs);
   const row = inputRow(state.inputs);
   const prediction = state.prediction.join('');
@@ -419,7 +427,7 @@ async function check(userInitiated = false) {
     const chainBits = unpack(chain, entry.nOut);
     if (hex(chain) !== hex(pack(chainBits))) throw new Error('Invalid packed output');
     const record = { row, prediction, chain: chainBits.join(''), local: local.outputBits.join(''), time: Date.now() };
-    await saveCheck(entry, record);
+    await saveCheck(entry, record, submission);
     updateProgress();
     renderTruth();
     renderAdvance();

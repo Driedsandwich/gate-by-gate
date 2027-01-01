@@ -48,6 +48,21 @@ test('a delayed check records the submitted prediction without grading an edit',
   assert.equal(verdict(), undefined);
 });
 
+test('an older check that finishes last does not replace a newer answer', async t => {
+  const { check, evaluate, predict, records } = await openNand(t);
+  let finishFirst;
+  evaluate.mock.mockImplementationOnce(() => new Promise(resolve => { finishFirst = resolve; }));
+  check();
+  predict(1);
+  check();
+  await setImmediate();
+  assert.equal(records()[rowKey(0)].prediction, '1');
+
+  finishFirst(Uint8Array.of(1));
+  await setImmediate();
+  assert.equal(records()[rowKey(0)].prediction, '1');
+});
+
 test('a failed recheck clears the old verdict and keeps the checked row', async t => {
   const { at, check, evaluate, verdict } = await openNand(t);
   check();
